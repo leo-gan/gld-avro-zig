@@ -1,5 +1,7 @@
 # gld-avro-zig
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-avro-zig is an [Apache Avro](https://avro.apache.org/docs/1.11.1/specification/)
 serializer written in [Zig](https://ziglang.org/) 0.16. The codec and the code
 generator are Zig. They do not wrap libavro.
